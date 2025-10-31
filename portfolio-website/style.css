@@ -1,0 +1,84 @@
+/* Basic styles for portfolio */
+:root{
+  --accent: #ff5c8d;
+  --bg: #ffffff;
+  --text: #2b2b2b;
+  --muted: #666;
+  --container-width: 1100px;
+  --radius: 12px;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Poppins',sans-serif;
+  margin:0;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.6;
+}
+
+/* Container */
+.container{
+  width:90%;
+  max-width:var(--container-width);
+  margin:0 auto;
+}
+
+/* Header / Nav */
+header{
+  background:#0f1724;
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 0;
+}
+.logo{font-weight:700;margin:0}
+.nav-links{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+.nav-links a{color:white;text-decoration:none;font-weight:500}
+
+/* Hero */
+.hero{
+  display:flex;
+  gap:30px;
+  align-items:center;
+  padding:60px 0;
+}
+.hero-text h2{font-size:2rem;margin:0 0 10px}
+.accent{color:var(--accent)}
+.cta{
+  display:inline-block;
+  margin-top:12px;
+  background:var(--accent);
+  color:white;
+  padding:10px 16px;
+  border-radius:8px;
+  text-decoration:none;
+}
+
+/* Hero image */
+.hero-image img{max-width:280px;width:100%;border-radius:var(--radius);background:#fff;padding:12px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+
+/* Sections */
+section{padding:50px 0;border-bottom:1px solid #f3f3f3}
+h2{margin-bottom:16px;color:var(--text);display:inline-block;border-bottom:3px solid var(--accent);padding-bottom:6px}
+.skills-list{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.skills-list li{background:var(--accent);color:#fff;padding:8px 12px;border-radius:20px}
+.project{background:#fafafa;padding:14px;border-radius:10px;margin-bottom:12px}
+
+/* Footer */
+footer{text-align:center;padding:20px 0;background:#0f1724;color:white}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero{flex-direction:column;text-align:center}
+  .nav-links{display:none}
+  nav{padding:12px 0;flex-direction:column;gap:12px}
+  .nav-links{display:flex;flex-direction:column;align-items:center}
+}
